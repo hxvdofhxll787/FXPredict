@@ -1,0 +1,118 @@
+.news-container {
+    padding: 40px;
+}
+
+.news-container h1 {
+    text-align: center;
+    margin: 40px 0px;
+    font-size: 50px;
+}
+
+.filters {
+    display: flex;
+    gap: 10px;
+    margin: 40px 0px;
+    font-size: 13px;
+}
+
+.filters .news-inactive {
+    background: rgba(8, 153, 129, 0.1);
+    color: #089981;
+    padding: 10px 20px;
+    border-radius: 22px;
+    border: 1px solid rgba(8, 153, 129, 0.1);
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.filters .news-inactive:hover {
+    border: 1px solid #089981;
+}
+
+.news-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-gap: 40px 40px;
+}
+
+.news-list a {
+    text-decoration: none;
+}
+
+.news-list a:hover {
+    background: rgba(8, 153, 129, 0.1);
+    border-radius: 14px;
+}
+
+.news-list a:hover .news-item-title, .news-list a:hover .news-item div {
+    color: #089981 !important;
+}
+
+.news-item {
+    display: grid;
+    grid-gap: 10px;
+    grid-template-rows: 16px 1fr;
+    padding: 20px;
+}
+
+.news-item div {
+    display: flex;
+    gap: 10px;
+    font-size: 13px;
+    color: #707579;
+    align-self: center;
+}
+
+.news-item .news-item-title {
+    align-items: start;
+    font-size: 15px;
+    color: #131313;
+    line-height: 24px;
+}
+
+.news-active {
+    background: #089981;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 22px;
+    border: 1px solid rgba(8, 153, 129, 0.1);
+    cursor: pointer;
+    text-decoration: none;
+    pointer-events: none;
+}
+
+.news_pagination {
+    display: flex;
+    gap: 6px;
+    align-items: center;
+    margin: 40px 0px;
+}
+
+.news_pagination span {
+    font-size: 15px;
+    color: #131313;
+}
+
+.news_pagination a {
+    text-decoration: none;
+    font-size: 18px;
+    padding: 2px 9px 4px 9px;
+    border-radius: 4px;
+}
+
+.news_pagination .pagination-active {
+    background: rgba(8, 153, 129, 0.1);
+    border: 1px solid rgba(8, 153, 129, 0.1);
+    color: #089981
+}
+
+.news_pagination .pagination-inactive {
+    background: rgba(8, 153, 129, 0.1);
+    border: 1px solid rgba(8, 153, 129, 0.1);
+    color: #08998140;
+    pointer-events: none;
+}
+
+.news_pagination .pagination-active:hover {
+    border: 1px solid #089981;
+}

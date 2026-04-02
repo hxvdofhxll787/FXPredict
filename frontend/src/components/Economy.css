@@ -1,0 +1,201 @@
+.economy {
+    padding: 40px 40px;
+}
+
+.economy h1 {
+    text-align: center;
+    margin: 40px 0px;
+    font-size: 50px;
+    color: #131313;
+}
+
+.economy-indicators {
+    display: flex;
+    gap: 10px;
+    margin: 40px 0px;
+    font-size: 15px;
+    font-weight: 500;
+    border-bottom: 1px solid #e9e9e9;
+    padding: 0px 0px 20px 0px;
+}
+
+.economy .economy-indicators .indicator-inactive {
+    display: grid;
+    grid-gap: 6px;
+    color: #089981;
+    padding: 10px 20px;
+    border-radius: 42px;
+    cursor: pointer;
+    text-decoration: none;
+    border: 1px solid white;
+    width: 250px;
+    grid-template-rows: 1fr 1fr;
+}
+
+.economy .economy-indicators .indicator-inactive .fs-13, .economy .economy-indicators .indicator-active .fs-13 {
+    font-size: 14px;
+    font-weight: 400;
+    grid-row: 2 / 2 !important;
+}
+
+.economy .economy-indicators .indicator-inactive span, .economy .economy-indicators .indicator-active span {
+    grid-row: 1 / 1;
+    align-self: center;
+}
+
+.economy .economy-indicators .indicator-inactive:hover {
+    border: 1px solid rgba(8, 153, 129, 0.1);
+    background: rgba(8, 153, 129, 0.1);
+}
+
+.economy .economy-indicators .indicator-active {
+    display: grid;
+    grid-gap: 6px;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 42px;
+    cursor: pointer;
+    text-decoration: none;
+    border: 1px solid #089981;
+    width: 250px;
+    background: #089981;
+    pointer-events: none;
+    grid-template-rows: 1fr 1fr;
+}
+
+.economy .economy-indicators img {
+    width: 50px;
+    border-radius: 50px;
+    grid-row: 1 / 3;
+    filter: brightness(1.2) contrast(0.9) saturate(1);
+    opacity: 0.9;
+}
+
+.economy-chart {
+    max-width: 1760px;
+    padding: 0 40px;
+    margin: 60px 0 20px 0;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.economy-filters {
+    display: flex;
+    gap: 4px;
+    margin: 40px 0 80px 0;
+    padding: 0 40px;
+    border-top: 1px solid #e9e9e9;
+    padding: 20px 0px 0px 0px;
+}
+
+.economy-filters button {
+    color: #089981;
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    text-decoration: none;
+    border: 1px solid white;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.economy-filters .filter-active {
+    background: #089981;
+    color: white;
+    border: 1px solid #089981;
+    pointer-events: none;
+}
+
+.economy-filters .filter-inactive {
+    color: #089981;
+    background: white;
+    border: 1px solid white;
+}
+
+.economy-filters .filter-inactive:hover {
+    border: 1px solid rgba(8, 153, 129, 0.1);
+    background: rgba(8, 153, 129, 0.1);
+}
+
+@keyframes rotation {
+    0% {
+        transform:rotate(0deg);
+    }
+    100% {
+        transform:rotate(360deg);
+    }
+}
+
+.economy-chart svg {
+    color: #089981;
+    font-size: 50px;
+    animation-name: rotation;
+    animation-duration: 500ms;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    margin: 0;
+    padding: 0;
+}
+
+.economy-filters .additional {
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 400;
+    color: #089981;
+    background: rgba(8, 153, 129, 0.1);
+    border: 1px solid rgba(8, 153, 129, 0.1);
+}
+
+.economy-filters .additional:hover {
+    border: 1px solid #089981;
+}
+
+.economy-country div {
+    display: flex;
+    gap: 10px;
+    color: #131313;
+    margin: 40px 0;
+}
+
+.economy-country h1 {
+    text-align: left;
+    font-size: 32px;
+    font-weight: 500;
+}
+
+.economy-country a {
+    color: #089981;
+    padding: 8px 16px;
+    border-radius: 28px;
+    cursor: pointer;
+    text-decoration: none;
+    border: 1px solid white;
+    font-size: 15px;
+    font-weight: 400;
+}
+
+.economy-country .сountry-active {
+    background: #089981;
+    color: white;
+    border: 1px solid #089981;
+    pointer-events: none;
+}
+
+.economy-country .сountry-inactive {
+    color: #089981;
+    background: rgba(8, 153, 129, 0.1);
+    border: 1px solid rgba(8, 153, 129, 0.1);
+}
+
+.economy-country .сountry-inactive:hover {
+    border: 1px solid #089981;
+}
+
+.economy-indicators a img {
+    width: 50px;
+}

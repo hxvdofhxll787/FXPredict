@@ -1,0 +1,236 @@
+.user-profile {
+    width: 700px;
+    padding: 40px 0px;
+    justify-self: center;
+}
+
+.user-info {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    grid-gap: 0px 40px;
+    margin: 40px 0px;
+}
+
+.user-info .full-name {
+    color: #131313;
+    font-size: 26px;
+    font-weight: 600;
+    grid-row: 1;
+    align-self: center;
+}
+
+.user-info .avatar {
+    grid-row: 1 / 5;
+    border: 4px solid #131313;
+    color: #131313;
+    width: 160px;
+    height: 160px;
+    border-radius: 160px;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    font-size: 118px;
+}
+
+.user-info .date-joined {
+    grid-row: 3;
+    font-size: 15px;
+    align-self: center;
+}
+
+.user-info .date-joined strong {
+    font-weight: 600;
+}
+
+.user-info .email {
+    grid-row: 2;
+    font-size: 15px;
+    align-self: center;
+}
+
+.user-info .email strong {
+    font-weight: 600;
+}
+
+.user-info .status-subscription {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    font-size: 15px;
+}
+
+.user-info .status-subscription .not-subcription {
+    border: 1px solid red;
+    background: red;
+    width: 5px;
+    height: 5px;
+    border-radius: 5px;
+}
+
+.user-info .status-subscription .yes-subcription {
+    border: 1px solid #089981;
+    background: #089981;
+    width: 5px;
+    height: 5px;
+    border-radius: 5px;
+}
+
+.user-info .status-subscription strong {
+    font-weight: 600;
+}
+
+.personal-info {
+    display: grid;
+    grid-template-columns: 263px 1fr;
+    margin: 40px 0px;
+    grid-gap: 22px;
+    border: 1px solid #ebebeb;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0px 2px 4px #ebebeb;
+}
+
+.personal-info h1 {
+    font-size: 18px;
+    font-weight: 500;
+    color: #4a4a4a;
+    grid-column: 1 / 3;
+    margin: 0;
+}
+
+.personal-info h3 {
+    font-size: 15px;
+    font-weight: 400;
+    color: #4a4a4a;
+    grid-column: 1 / 3;
+    margin: 0;
+}
+
+.personal-info span {
+    font-size: 15px;
+    color: #4a4a4a;
+}
+
+.personal-info .user-info-add-btn {
+    width: max-content;
+    border: 1px solid rgba(8, 153, 129, 0.1);
+    background: rgba(8, 153, 129, 0.1);
+    color: #089981;
+    padding: 8px 20px;
+    border-radius: 5px;
+    font-size: 14px;
+    font-family: "roboto", sans-serif;
+    cursor: pointer;
+}
+
+.personal-info .user-info-add-btn:hover {
+    border: 1px solid #089981;
+}
+
+.personal-info .user-info-change-btn {
+    width: max-content;
+    border: 1px solid #089981;
+    background: #089981;
+    color: white;
+    padding: 8px 20px;
+    border-radius: 5px;
+    font-size: 14px;
+    font-family: "roboto", sans-serif;
+    cursor: pointer;
+}
+
+.personal-info .user-info-change-btn:hover {
+    background: rgba(8, 153, 129, 0.85);
+}
+
+.personal-info span {
+    align-self: center;
+}
+
+.personal-info input {
+    border: 1px solid #089981;
+    outline: none;
+    padding: 8px 10px;
+    border-radius: 2px;
+}
+
+.personal-info form {
+    display: flex;
+    gap: 14px;
+}
+
+.subscription-info h1 {
+    font-size: 18px;
+    font-weight: 500;
+    color: #4a4a4a;
+    margin: 0;
+}
+
+.subscription-info h3 {
+    font-size: 15px;
+    font-weight: 400;
+    color: #4a4a4a;
+    margin: 0;
+}
+
+.subscription-info span {
+    font-size: 15px;
+    color: #4a4a4a;
+}
+
+.subscription-info {
+    display: grid;
+    margin: 40px 0px;
+    grid-gap: 40px;
+    border: 1px solid #ebebeb;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0px 2px 4px #ebebeb;
+}
+
+.subscription-info .subscription {
+    display: grid;
+    grid-gap: 22px;
+}
+
+.subscription-info .subscription a, .subscription-info .subscription button {
+    width: max-content;
+    border: 1px solid rgba(8, 153, 129, 0.1);
+    background: rgba(8, 153, 129, 0.1);
+    color: #089981;
+    padding: 8px 20px;
+    border-radius: 5px;
+    font-size: 15px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.subscription-info .subscription a, .subscription-info .subscription button:hover {
+    border: 1px solid #089981;
+}
+
+.subscription-info .purchase-history {
+    display: grid;
+    grid-gap: 22px;
+}
+
+.purchase-history .purchase-history-item {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    justify-items: center;
+    align-items: center;
+    font-size: 15px;
+    color: #131313;
+}
+
+.purchase-history .purchase-history-item-title {
+    font-weight: 500;
+}
+
+.purchase-history .purchase-history-item .active {
+    color: #089981;
+}
+
+.purchase-history .purchase-history-item .inactive {
+    color: red;
+}

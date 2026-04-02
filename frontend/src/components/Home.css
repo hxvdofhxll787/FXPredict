@@ -1,0 +1,295 @@
+.content .home {
+    width: max-content;
+    justify-self: center;
+    margin: 40px 0;
+    display: grid;
+    grid-template-columns: auto auto;
+    grid-gap: 15px;
+}
+
+.home .latest-news {
+    width: 570px;
+    display: grid;
+    grid-template-columns: 180px 180px 180px;
+    grid-template-rows: repeat(auto-fill, auto);
+    gap: 15px;
+    border-radius: 10px;
+    box-shadow: 0 0 6px #dcdcdc;
+    padding: 20px;
+}
+
+.home .latest-news .big-news {
+    position: relative;
+    height: 360px;
+    overflow: hidden;
+    border-radius: 13px;
+    grid-column: 1 / 4;
+}
+
+.home .latest-news .big-news:hover .big-img {
+    transform: scale(1.04);
+}
+
+.home .latest-news .big-news .big-news-image {
+    height: 360px;
+    overflow: hidden;
+    width: 570px;
+    position: relative;
+    border-radius: 13px;
+    display: grid;
+    justify-items: center;
+    align-items: center;
+}
+
+.home .latest-news .big-news .big-news-title {
+    position: absolute;
+    z-index: 1;
+    display: grid;
+    font-size: 27px;
+    font-weight: 500;
+    color: white;
+    bottom: 0;
+    left: 0;
+    padding: 14px;
+    gap: 20px;
+}
+
+.home .latest-news .big-news .big-news-gradient {
+    content: "";
+    position: absolute;
+    background: linear-gradient(transparent 40%, black 100%);
+    inset: 0px;
+}
+
+.home .latest-news .big-news .big-news-title .big-news-date {
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.home .latest-news .big-news .big-img {
+    position: absolute;
+    min-width: 100%;
+    max-width: 100%;
+    min-height: 100%;
+    max-height: 100%;
+    transition: all 0.3s ease-in-out;
+    will-change: transform;
+}
+
+.latest-news .small-news {
+    width: 180px;
+    display: grid;
+    font-size: 15px;
+    text-decoration: none;
+    font-weight: 500;
+    color: #131313;
+    grid-template-rows: 120px 79px 17px;
+    grid-gap: 15px;
+}
+
+.latest-news .small-news .small-news-title {
+    display: -webkit-box;
+    -webkit-line-clamp: 4;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    padding: 0px 1px;
+    line-height: 20px;
+}
+
+.latest-news .small-news .small-news-date {
+    font-size: 14px;
+    font-weight: 400;
+    color: #707579;
+}
+
+.latest-news .small-news .div-small-img {
+    width: 180px;
+    height: 120px;
+    overflow: hidden;
+    border-radius: 13px;
+}
+
+.latest-news .small-news:hover .small-img {
+    transform: scale(1.04);
+}
+
+.latest-news .small-news:hover .small-news-title {
+    color: #089981;
+}
+
+.latest-news .small-news .small-img {
+    width: 180px;
+    height: 120px;
+    transition: all 0.3s ease-in-out;
+    will-change: transform;
+}
+
+.latest-news h1 {
+    font-size: 30px;
+    font-weight: 500;
+    width: max-content;
+    margin: 4px;
+}
+
+.latest-economics-data {
+    border-radius: 10px;
+    box-shadow: 0 0 6px #dcdcdc;
+    padding: 20px;
+    width: 364px;
+}
+
+.latest-economics-data h1 {
+    font-size: 30px;
+    font-weight: 500;
+    width: max-content;
+    margin: 4px;
+}
+
+.latest-pair-data {
+    border-radius: 10px;
+    box-shadow: 0 0 6px #dcdcdc;
+    padding: 20px;
+    grid-column: 1 / 3;
+}
+
+.latest-pair-data h1 {
+    font-size: 30px;
+    font-weight: 500;
+    width: max-content;
+    margin: 4px;
+}
+
+.latest-pair-data .latest-item div {
+    display: grid;
+    font-size: 15px;
+    grid-template-columns: 274px 1fr 1fr 1fr 1fr 1fr;
+    border-bottom: 1px solid #e8e8e8;
+}
+
+.latest-pair-data .latest-item a div:hover {
+    background: rgba(8, 153, 129, 0.1);
+}
+
+.latest-item .item-title .just-left {
+    display: block !important;
+}
+
+.latest-pair-data .latest-item a {
+    text-decoration: none;
+    color: #131313;
+}
+
+.latest-pair-data .latest-item a div img {
+    width: 14px;
+    border-radius: 50px;
+    filter: brightness(1.2) contrast(0.9) saturate(1);
+    opacity: 0.9;
+}
+
+.latest-pair-data .latest-item a div .first-img, .latest-pair-data .latest-item a div .second-img {
+    position: absolute;
+}
+
+.latest-pair-data .latest-item a div .first-img {
+    left: 0;
+    bottom: 0;
+    z-index: 1;
+    width: 14px;
+    height: 14px;
+    border-radius: 15px;
+    border: 1px solid white;
+}
+
+.latest-pair-data .latest-item a div .second-img {
+    right: 0;
+    top: 0;
+}
+
+.latest-pair-data .latest-item a div .span-img {
+    position: relative;
+    width: 23px;
+}
+
+.latest-pair-data .latest-item a div .just-left span {
+    padding: 0;
+    margin: 0;
+}
+
+.latest-pair-data .latest-item div span {
+    justify-self: end;
+    margin: 14px 0;
+    padding: 0 10px;
+}
+
+.latest-pair-data .latest-item div .just-left {
+    justify-self: start;
+    display: grid;
+    gap: 6px;
+    grid-template-columns: 22px 1fr;
+}
+
+.latest-pair-data .latest-item .item-title {
+    font-weight: 500;
+    border-bottom: 1px solid #089981;
+}
+
+.latest-pair-data .latest-item .item .red {
+    color: #f23645;
+}
+
+.latest-pair-data .latest-item .item .green {
+    color: #089981;
+}
+
+.latest-economics-data .macro-items a {
+    text-decoration: none;
+    color: #131313;
+    border-bottom: 1px solid #e8e8e8;
+}
+
+.latest-economics-data .macro-items a div:hover {
+    border-bottom: 1px solid #e8e8e8;
+    background: rgba(8, 153, 129, 0.1);
+}
+
+.latest-economics-data .macro-items a:hover {
+    color: #089981;
+}
+
+.latest-economics-data .macro-items div {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-column-gap: 26px;
+    border-bottom: 1px solid #e8e8e8;
+    padding: 0 10px;
+}
+
+.latest-economics-data .macro-items div span {
+    margin: 14px 0;
+    justify-self: end;
+}
+
+.latest-economics-data .macro-items div span img {
+    width: 19px;
+    border-radius: 50px;
+    filter: brightness(1.2) contrast(0.9) saturate(1);
+    opacity: 0.9;
+}
+
+.latest-economics-data .macro-items div .just-left {
+    justify-self: start !important;
+    display: flex;
+    gap: 5px;
+}
+
+.latest-economics-data .macro-items div .just-left span {
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+.latest-economics-data .macro-items .item-title {
+    border-bottom: 1px solid #089981;
+    font-weight: 500;
+}
+

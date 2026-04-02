@@ -1,0 +1,250 @@
+.logo_img {
+    width: 150px;
+}
+
+.login_img {
+    width: 28px;
+    fill: #131313;
+    cursor: pointer;
+}
+
+.login .user {
+    width: 35px;
+    height: 35px;
+    border: 2px solid #131313;
+    color: #131313;
+    border-radius: 35px;
+    display: grid;
+    justify-content: center;
+    align-content: center;
+    cursor: pointer;
+    font-weight: 500;
+    font-size: 21px;
+}
+
+.login_img:hover {
+    fill: #089981;
+}
+
+.login .user:hover {
+    border: 2px solid #089981;
+    color: #089981;
+}
+
+.login_img.active {
+    fill: #089981;
+}
+
+.login .user.active {
+    border: 2px solid #089981;
+    color: #089981;
+}
+
+.logo {
+    justify-self: start;
+    align-self: center;
+}
+
+.login {
+    justify-self: end;
+    align-self: center;
+    display: flex;
+    gap: 16px;
+}
+
+.login button {
+    border: 1px solid #089981;
+    color: #089981;
+    background: white;
+    padding: 0 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    height: 39px;
+}
+
+.login button:hover {
+    background: rgba(8, 153, 129, 0.1);
+}
+
+.main_menu {
+    font-size: 15px;
+    justify-self: center;
+    align-self: center;
+}
+
+.main_menu .menu {
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    justify-self: center;
+    align-self: center;
+}
+
+.main_menu .menu .menu_link {
+    position: relative;
+    color: #131313;
+    text-decoration: none;
+    padding: 12px 15px;
+}
+
+.main_menu .menu .menu_link::after {
+    position: absolute;
+    content: '';
+    left: 0;
+    bottom: 0;
+    display: block;
+    width: 0;
+    height: 2px;
+    background: #089981;
+    transition: 0.5s;
+}
+
+.main_menu .menu .menu_link:hover:after {
+    width: 100%;
+}
+
+.main_menu .menu .menu-item {
+    list-style: none;
+}
+
+.main_menu ul .menu_link:hover {
+    color: #089981;
+}
+
+.menu_link.hovered {
+    color: #089981 !important;
+}
+
+.menu_link.hovered::after {
+    width: 100% !important;
+}
+
+.main_menu > ul > li {
+    position: relative;
+}
+
+.main_menu .submenu_link {
+    color: #131313;
+    text-decoration: none;
+}
+
+.submenu .submenu-source:hover {
+    background: rgba(8, 153, 129, 0.1);
+    color: #089981;
+}
+
+.submenu .submenu-source::after {
+    position: absolute;
+    content: '';
+    left: 0;
+    bottom: 0;
+    display: block;
+    width: 0;
+    height: 2px;
+    background: #089981;
+    transition: 0.5s;
+}
+
+.submenu .submenu-source {
+    position: relative;
+}
+
+.submenu .submenu-source:hover:after {
+    width: 100%;
+}
+
+.submenu {
+    background: white;
+    border: 1px solid #ebebeb;
+    width: 200px;
+    border-radius: 8px;
+    opacity: 0;
+    visibility: hidden;
+    padding: 6px 0px;
+    margin-top: 0;
+}
+
+.div_submenu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    margin-top: 13px;
+    padding-top: 5px;
+    z-index: 2;
+}
+
+.submenu li {
+    list-style: none;
+    font-size: 15px;
+    padding: 14px;
+}
+
+.menu-item:hover .submenu {
+    opacity: 1;
+    visibility: visible;
+}
+
+.login nav {
+    position: absolute;
+    background: white;
+    padding: 6px 0px;
+    top: 68px;
+    right: 10px;
+    border: 1px solid #ebebeb;
+    width: 200px;
+    border-radius: 8px;
+    box-shadow: 0px 2px 4px #ebebeb;
+}
+
+.login nav ul {
+    padding: 0;
+    margin: 0;
+}
+
+.login nav ul li {
+    display: flex;
+    gap: 8px;
+    position: relative;
+    list-style: none;
+    font-size: 15px;
+    padding: 11px;
+    cursor: pointer;
+    align-items: center;
+}
+
+.login nav ul li::after {
+    position: absolute;
+    content: '';
+    left: 0;
+    bottom: 0;
+    display: block;
+    width: 0;
+    height: 2px;
+    background: #089981;
+    transition: 0.5s;
+}
+
+.login nav ul li:hover:after {
+    width: 100%;
+}
+
+.login nav ul .loginLink {
+    color: #131313;
+    text-decoration: none;
+}
+
+.login nav ul li:hover {
+    background: rgba(8, 153, 129, 0.1);
+    color: #089981;
+}
+
+.submenu .submenu-title {
+    color: #707579;
+    font-size: 11px !important;
+    padding: 14px 14px 2px 14px;
+}
+
+.submenu .submenu-title-hidden {
+    display: none;
+}

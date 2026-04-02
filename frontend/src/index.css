@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+    margin: 0;
+    font-family: "roboto", sans-serif;
+    display: grid;
+    grid-template-rows: minmax(min-content, 1fr); /*69px */
+    min-height: 100vh;
+}
+
+header {
+    display: grid;
+    grid-template-columns: 210px 1fr 210px;
+    padding: 10px 40px;
+    height: 49px;
+    position: fixed;
+    max-width: 100%;
+    top: 0;
+    left: 0;
+    right: 0;
+    background: white;
+    z-index: 99999999999;
+}
+
+body .content {
+    min-height: 0;
+    display: grid;
+
+    margin: 69px 0 0 0;
+}
+
+.breadcrumbs {
+    display: flex;
+    gap: 10px;
+    font-size: 14px;
+}
+
+.breadcrumbs a {
+    color: #089981;
+    text-decoration: none;
+}
+
+.breadcrumbs span {
+    color: #a1a1a1;
+}
+
+.breadcrumbs .truncate-text {
+  display: inline-block;
+  max-width: 300px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.currency-header, .economy-header, .news-header {
+    color: #089981 !important;
+}
+
+.toast-success {
+    top: 60px;
+}
+
+.toast-error {
+    top: 60px;
+}

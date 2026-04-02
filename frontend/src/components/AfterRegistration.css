@@ -1,0 +1,28 @@
+.after_registration {
+    justify-self: center;
+    align-self: center;
+    text-align: center;
+    color: #131313;
+    font-size: 15px;
+}
+
+.after_registration h2 {
+    width: 900px;
+    font-size: 20px;
+    font-weight: normal;
+}
+
+.after_registration .link_to_head {
+    font-size: 15px;
+    background: #089981;
+    cursor: pointer;
+    color: white;
+    border: 1px solid #089981;
+    padding: 20px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.after_registration .link_to_head:hover {
+    background: rgba(8, 153, 129, 0.84);
+}

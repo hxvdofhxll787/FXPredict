@@ -1,0 +1,27 @@
+.activate_account {
+    justify-self: center;
+    align-self: center;
+    text-align: center;
+    color: #131313;
+    font-size: 15px;
+}
+
+.activate_account h2 {
+    width: 900px;
+    font-size: 20px;
+    font-weight: normal;
+}
+
+.activate_account button {
+    font-size: 15px;
+    background: #089981;
+    cursor: pointer;
+    color: white;
+    border: 1px solid #089981;
+    padding: 20px;
+    border-radius: 6px;
+}
+
+.activate_account button:hover {
+    background: rgba(8, 153, 129, 0.84);
+}

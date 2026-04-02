@@ -1,0 +1,180 @@
+.additional-indicator {
+    padding: 40px;
+    color: #131313;
+}
+
+.additional-indicator h1 {
+    font-size: 40px;
+    font-weight: 500;
+    margin: 40px 0;
+    text-align: center;
+    display: flex;
+    justify-self: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.additional-indicator h1 img{
+    width: 70px;
+    border-radius: 50px;
+    filter: brightness(1.2) contrast(0.9) saturate(1);
+    opacity: 0.9;
+}
+
+.additional-indicator .additional-indicator-info {
+    margin: 20px 0 40px 0;
+}
+
+.additional-indicator .additional-indicator-info .info {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px 64px;
+}
+
+.additional-indicator .additional-indicator-info h1 {
+    text-align: left;
+    font-size: 30px;
+    margin: 0 0 20px 0;
+    padding: 0;
+}
+
+.additional-indicator .additional-indicator-info .info p {
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.additional-indicator .additional-indicator-info .info span {
+    font-size: 18px;
+    color: #131313;
+}
+
+.additional-indicator .additional-indicator-info .info span a {
+    text-decoration: none;
+    color: #131313;
+    display: flex;
+    gap: 6px;
+    align-items: center;
+}
+
+.additional-indicator .additional-indicator-info .info span a:hover {
+    color: #089981;
+}
+
+.additional-indicator-selector {
+    width: max-content;
+    position: relative;
+    justify-self: right;
+    margin-right: 40px;
+    margin-bottom: 40px;
+}
+
+.border {
+    border-bottom: 1px solid #e9e9e9;
+}
+
+.additional-indicator-selector nav {
+    position: absolute;
+    display: none;
+    width: 100%;
+    box-shadow: 0px 1px 2px #08998175;
+    border-radius: 6px;
+    background: white;
+    padding: 5px 0;
+    top: 41px;
+    z-index: 5;
+}
+
+.additional-indicator-selector .active {
+    display: block;
+}
+
+.additional-indicator-selector nav ul {
+    margin: 0;
+    padding: 0;
+}
+
+.additional-indicator-selector nav ul .li-title {
+    color: #707579;
+    background: white;
+    font-size: 12px;
+    font-weight: 500;
+    padding: 8px 20px;
+}
+
+.additional-indicator-selector nav ul .select-link {
+    pointer-events: none;
+}
+
+.additional-indicator-selector nav ul .select-li {
+    background: rgba(7, 138, 117, 0.68);
+    color: white;
+}
+
+.additional-indicator-selector nav ul a {
+    text-decoration: none;
+    color: #089981;
+}
+
+.additional-indicator-selector nav ul .link:hover {
+    background: rgba(8, 153, 129, 0.1);
+}
+
+.additional-indicator-selector nav ul li {
+    list-style-type: none;
+    margin: 0;
+    width: calc(100% - 40px);
+    padding: 10px 20px;
+}
+
+.additional-indicator-selector button {
+    font-size: 16px;
+    padding: 10px 20px;
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    border-radius: 6px;
+    border: 1px solid #089981;
+    background: white;
+    cursor: pointer;
+    color: #089981;
+}
+
+.additional-indicator-selector button.selector-active {
+    background: rgba(8, 153, 129, 0.1);
+}
+
+.additional-indicator-selector button.selector-active svg {
+    transform: rotate(180deg);
+}
+
+.additional-indicator-selector button span {
+    display: flex;
+    align-items: center;
+}
+
+.additional-indicator-selector button:hover {
+    background: rgba(8, 153, 129, 0.1);
+}
+
+.info div span .red {
+    color: #f23645 !important;
+    font-size: 15px !important;
+}
+
+.info div span .green {
+    color: #089981 !important;
+    font-size: 15px !important;
+}
+
+.info div .red {
+    color: #f23645 !important;
+}
+
+.info div .green {
+    color: #089981 !important;
+}
+
+.info div span {
+    display: flex;
+    gap: 6px;
+}

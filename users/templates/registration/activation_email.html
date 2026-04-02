@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            display: grid;
+            justify-items: center;
+        }
+        .container { max-width: 600px; margin: 0 auto; padding: 20px; }
+        .header { background: #4CAF50; color: white; padding: 10px; text-align: center; }
+        .button {
+            display: inline-block;
+            background: #089981;
+            color: white !important;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            width: max-content;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Активация аккаунта</h1>
+        </div>
+        <p>Здравствуйте, {{ user.username }}!</p>
+        <p>Для завершения регистрации нажмите кнопку:</p>
+        <a href="{{ activation_link }}" class="button">Активировать аккаунт</a>
+        <p>Если это не вы, проигнорируйте письмо.</p>
+    </div>
+</body>
+</html>
